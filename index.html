@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lab 6</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Lab 6</h1>
+<h2>Like or dislike</h2>
+
+<div class="voteBox">
+    
+    <div class="box" id="likeBox">
+        <button id="likeBtn" class="voteBtn">👍</button>
+        <span id="likeCount" class="number">0</span>
+    </div>
+
+    <div class="box" id="disBox">
+        <button id="dislikeBtn" class="voteBtn">👎</button>
+        <span id="dislikeCount" class="number">0</span>
+    </div>
+
+</div>
+
+<h2>Comments</h2>
+
+<textarea id="commentInput" placeholder="Write a comment..."></textarea>
+
+<div class="btns">
+    <button id="commentSubmit" class="smallBtn">Submit</button>
+    <button id="reset" class="smallBtn">Clear</button>
+</div>
+
+<div id="commentsArea"></div>
+
+<div id="msg"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
